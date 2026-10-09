@@ -36,7 +36,7 @@ This database and its contents are for **academic and educational purposes** onl
 **ZhengMing (争鸣) is an open-source evaluation ecosystem for assessing and advancing LLMs in Chinese literature, integrating dataset, benchmark, competition, and an open leaderboard.**
 
 <div align="center">
-  <img src="https://github.com/isShayulajiao/ZhengMing/blob/main/overall.png" 
+  <img src="./overall.png" alt="overall">
        alt="ZhengMing overall" 
        width="100%">
 </div>
@@ -53,7 +53,7 @@ This database and its contents are for **academic and educational purposes** onl
 ZhengMing is a diverse, multi-task benchmark for Chinese literary natural language processing (NLP), designed to evaluate the capabilities of large language models (LLMs) across a wide range of real-world literary tasks. It integrates open-source resources with expert-annotated data, striking a balance among task diversity, genre coverage, and scalability, and comprises 6 literary tasks and 19 literary datasets. Unlike other benchmarks that rely entirely on LLM-generated data, ZhengMing combines ancient and modern Chinese corpora, reducing synthetic data bias while maintaining high cost efficiency.
 
 <div align="center">
-  <img src="https://github.com/isShayulajiao/ZhengMing/blob/main/overview.png" 
+  <img src="./overview.png" alt="overview">
        alt="ZhengMing overall" 
        width="100%">
 </div>
